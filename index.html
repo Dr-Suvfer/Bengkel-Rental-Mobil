@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul Bengkel Maintenance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50">
+
+<section class="py-16">
+    <div class="max-w-7xl mx-auto px-4">
+
+```
+    <div class="flex justify-between items-center mb-8">
+        <div>
+            <h1 class="text-3xl font-bold text-gray-900">
+                Bengkel Maintenance
+            </h1>
+
+            <p class="text-gray-500 mt-2">
+                Pengelolaan data bengkel mitra perawatan kendaraan.
+            </p>
+        </div>
+
+        <a href="tambah.html"
+           class="bg-blue-600 text-white px-5 py-3 rounded-lg">
+            + Tambah Bengkel
+        </a>
+    </div>
+
+    <div class="bg-white rounded-xl shadow overflow-hidden">
+
+        <table class="w-full">
+            <thead class="bg-gray-900 text-white">
+                <tr>
+                    <th class="p-4 text-left">No</th>
+                    <th class="p-4 text-left">Nama Bengkel</th>
+                    <th class="p-4 text-left">Lokasi</th>
+                    <th class="p-4 text-left">Kontak</th>
+                    <th class="p-4 text-left">Jenis Layanan</th>
+                    <th class="p-4 text-left">Status</th>
+                    <th class="p-4 text-left">Aksi</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr class="border-b">
+                    <td class="p-4">1</td>
+                    <td class="p-4 font-semibold">Bengkel Jaya Motor</td>
+                    <td class="p-4">Bandung</td>
+                    <td class="p-4">08123456789</td>
+                    <td class="p-4">Service Mesin</td>
+                    <td class="p-4">Aktif</td>
+                    <td class="p-4">
+                        <a href="edit.html" class="text-blue-600 mr-3">
+                            Edit
+                        </a>
+
+                        <a href="#" class="text-red-600"
+                           onclick="return confirm('Hapus data ini?')">
+                            Hapus
+                        </a>
+                    </td>
+                </tr>
+
+                <tr class="border-b">
+                    <td class="p-4">2</td>
+                    <td class="p-4 font-semibold">Bengkel Sejahtera</td>
+                    <td class="p-4">Jakarta</td>
+                    <td class="p-4">08234567890</td>
+                    <td class="p-4">Ganti Oli</td>
+                    <td class="p-4">Aktif</td>
+                    <td class="p-4">
+                        <a href="edit.html" class="text-blue-600 mr-3">
+                            Edit
+                        </a>
+
+                        <a href="#" class="text-red-600"
+                           onclick="return confirm('Hapus data ini?')">
+                            Hapus
+                        </a>
+                    </td>
+                </tr>
+
+            </tbody>
+        </table>
+
+    </div>
+
+</div>
+```
+
+</section>
+
+</body>
+</html>
